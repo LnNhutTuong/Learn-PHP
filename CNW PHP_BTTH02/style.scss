@@ -1,15 +1,39 @@
 .shop-container {
   .shop-header {
-    font-size: 22px;
+    font-size: 20px;
+    nav {
+      padding: 10px;
+      background-color: rgb(77, 158, 233) !important;
+      a {
+        color: white !important;
+        &:hover {
+          border: 1px solid rgb(20, 136, 245);
+          border-radius: 10px;
+          background: none;
+        }
+      }
+    }
     .name-shop {
       text-align: center;
-      font-size: 33px;
+      font-size: 26px;
       font-weight: 10px;
     }
+    button {
+      color: white !important;
+      padding: 10px;
+      border: 1px solid rgb(20, 136, 245);
+      border-radius: 10px;
+      background: none;
+      font-size: 20px;
+    }
   }
+
   .shop-content {
+    margin-top: 22px;
+    color: rgb(77, 158, 233);
     .list-product {
-      margin-top: 22px;
+      margin-top: -22px;
+
       .row {
         text-align: center;
         display: flex;
@@ -29,6 +53,7 @@
           .price {
             font-size: 16px;
             font-weight: bolder !important;
+            color: red;
           }
           button {
             font-size: 16px;
@@ -41,4 +66,22 @@
       }
     }
   }
+  .pagination {
+    &.text-center {
+      display: flex;
+      justify-content: center;
+    }
+  }
+}
+.shop-footer {
+  margin-top: 22px;
+  text-align: center;
+  img {
+    width: 70%;
+  }
+}
+.footer-content {
+  padding-top: 22px;
+  margin: 0 !important;
+  background-color: rgb(77, 158, 233);
 }
