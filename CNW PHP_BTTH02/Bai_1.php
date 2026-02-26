@@ -6,15 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link rel="stylesheet" href="style.scss">
-    <title>ABC Shop</title>
+    <title>Lâm Nguyễn Nhựt Tường - DPM235495</title>
 </head>
 
 <body>
 
     <?php
-
-    use function PHPSTORM_META\map;
-
     $conn = mysqli_connect("localhost", "root", "", "abc_shop");
     if (!$conn) {
         die("Lỗi kết nối ! " . mysqli_connect_error());
@@ -24,7 +21,7 @@
     <div class="shop-container container">
         <div class="shop-header">
             <nav class="navbar navbar-expand-lg navbar-light bg-light">
-                <a class="name-shop navbar-brand" href="#">ABC Shop</a>
+                <a class="name-shop navbar-brand" href="#">Nhựt Tường</a>
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
                     <ul class="navbar-nav mr-auto">
                         <li class="nav-item active">
